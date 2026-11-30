@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-11-23T17:59:49+00:00",
+  "verified_at": "2026-11-30T19:03:08+00:00",
   "catalog_version": 1,
   "totals": {
     "sources": 27,
@@ -16,8 +16,8 @@
       "name": "Close-approach data (next 60 days, inside 0.05 au)",
       "url": "https://ssd-api.jpl.nasa.gov/cad.api?date-min=now&date-max=%2B60&dist-max=0.05&sort=dist&limit=20",
       "status": 200,
-      "elapsed_ms": 49,
-      "bytes": 3717,
+      "elapsed_ms": 63,
+      "bytes": 3728,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -37,8 +37,8 @@
       "name": "Impact-risk table (Palermo scale >= -5)",
       "url": "https://ssd-api.jpl.nasa.gov/sentry.api?ps-min=-5",
       "status": 200,
-      "elapsed_ms": 29,
-      "bytes": 56252,
+      "elapsed_ms": 48,
+      "bytes": 55974,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -57,7 +57,7 @@
       "name": "Bolide / fireball detections",
       "url": "https://ssd-api.jpl.nasa.gov/fireball.api?limit=10&sort=-date",
       "status": 200,
-      "elapsed_ms": 19,
+      "elapsed_ms": 24,
       "bytes": 897,
       "content_type": "application/json",
       "verdict": "pass",
@@ -78,7 +78,7 @@
       "name": "Bulk query \u2014 potentially hazardous asteroids",
       "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=full_name%2CH%2Cdiameter%2Cmoid%2Cclass&sb-group=pha&limit=10",
       "status": 200,
-      "elapsed_ms": 3497,
+      "elapsed_ms": 3392,
       "bytes": 750,
       "content_type": "application/json",
       "verdict": "pass",
@@ -98,8 +98,8 @@
       "name": "Scout \u2014 imminent-impactor hazard assessment",
       "url": "https://ssd-api.jpl.nasa.gov/scout.api",
       "status": 200,
-      "elapsed_ms": 32,
-      "bytes": 22683,
+      "elapsed_ms": 26,
+      "bytes": 21625,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -117,7 +117,7 @@
       "name": "Observer table for 99942 Apophis",
       "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND='99942'&OBJ_DATA='NO'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='500%40399'&START_TIME='2026-01-01'&STOP_TIME='2026-01-02'&STEP_SIZE='1+d'",
       "status": 200,
-      "elapsed_ms": 262,
+      "elapsed_ms": 196,
       "bytes": 37842,
       "content_type": "application/json",
       "verdict": "pass",
@@ -136,7 +136,7 @@
       "name": "Close approaches for a date range",
       "url": "https://api.nasa.gov/neo/rest/v1/feed?start_date=2026-09-01&end_date=2026-09-03&api_key=DEMO_KEY",
       "status": 200,
-      "elapsed_ms": 3044,
+      "elapsed_ms": 563,
       "bytes": 22280,
       "content_type": "application/json",
       "verdict": "pass",
@@ -156,7 +156,7 @@
       "name": "Catalogue statistics",
       "url": "https://api.nasa.gov/neo/rest/v1/stats?api_key=DEMO_KEY",
       "status": 200,
-      "elapsed_ms": 2652,
+      "elapsed_ms": 177,
       "bytes": 220,
       "content_type": "application/json",
       "verdict": "pass",
@@ -176,8 +176,8 @@
       "name": "Full NEA list (documented automated-data-access endpoint)",
       "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=allneo.lst",
       "status": 200,
-      "elapsed_ms": 1411,
-      "bytes": 1338146,
+      "elapsed_ms": 1546,
+      "bytes": 1339696,
       "content_type": "text/plain",
       "verdict": "pass",
       "checks_passed": [
@@ -194,8 +194,8 @@
       "name": "Risk list (flat file)",
       "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=esa_risk_list",
       "status": 200,
-      "elapsed_ms": 1015,
-      "bytes": 301818,
+      "elapsed_ms": 1068,
+      "bytes": 301954,
       "content_type": "text/plain",
       "verdict": "pass",
       "checks_passed": [
@@ -203,7 +203,7 @@
         "bytes>=2000"
       ],
       "checks_failed": [],
-      "sample": "text: Last Update: 2026-11-23 13:22 UTC Object | Diameter | VI Max | VIs | Num/des. Name | m | *=Y | Date/Time | IP max | PS max |TS | Vel km/s | Years | IP cum | PS cum | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | NNNN | A | YYYY-MM-DD HH:MM | EEEEEEEE | NNN.NN | NN | NNN.NN | YYYY-YYYY | EEEEEEEE | NNN.NN | 2008JL3 | 30 | * | 2027-05-01 09:05 | 1.66E-4 | -2.10 | 0 | 14.01 | 2027-2126 | 1.84E-4 | -2.10 | 2023VD3 | 14 | * | 2034-11-08 17:08 | 2.35E-3 | -2.61 | 0 | 21.01 | 2034-2039 | 2.35E-3 | -2.61 | 2023TB2 | 60 | * | 2126-09-01 21:40 | 7.30E-4 | -2.92 |n/a | 13.11 | 2107-2126 | 8.26E-4 | -2.86 | 2025OB | 19",
+      "sample": "text: Last Update: 2026-11-30 14:36 UTC Object | Diameter | VI Max | VIs | Num/des. Name | m | *=Y | Date/Time | IP max | PS max |TS | Vel km/s | Years | IP cum | PS cum | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | NNNN | A | YYYY-MM-DD HH:MM | EEEEEEEE | NNN.NN | NN | NNN.NN | YYYY-YYYY | EEEEEEEE | NNN.NN | 2008JL3 | 30 | * | 2027-05-01 09:05 | 1.66E-4 | -2.10 | 0 | 14.01 | 2027-2126 | 1.84E-4 | -2.10 | 2023VD3 | 14 | * | 2034-11-08 17:08 | 2.35E-3 | -2.61 | 0 | 21.01 | 2034-2039 | 2.35E-3 | -2.61 | 2023TB2 | 60 | * | 2126-09-01 21:40 | 7.30E-4 | -2.92 |n/a | 13.11 | 2107-2126 | 8.26E-4 | -2.86 | 2025OB | 19",
       "decode": "gzip"
     },
     {
@@ -212,7 +212,7 @@
       "name": "Observation priority list",
       "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=esa_priority_neo_list",
       "status": 200,
-      "elapsed_ms": 542,
+      "elapsed_ms": 663,
       "bytes": 0,
       "content_type": "",
       "verdict": "fail",
@@ -230,8 +230,8 @@
       "name": "Upcoming close approaches",
       "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=esa_upcoming_close_app",
       "status": 200,
-      "elapsed_ms": 567,
-      "bytes": 25012,
+      "elapsed_ms": 705,
+      "bytes": 25150,
       "content_type": "text/plain",
       "verdict": "pass",
       "checks_passed": [
@@ -239,7 +239,7 @@
         "bytes>=500"
       ],
       "checks_failed": [],
-      "sample": "text: Last Update: 2026-11-23 15:58 UTC Object | | Miss Distance | Diameter | H | Max bright | Rel. vel | CAI index | Num/des. Name | Date | km | au | LD | m | *=Yes | mag | mag | km/s | | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | YYYY-MM-DD | DDDDDDD | D.DDDDDD | DD.DDD | NNNN | A | DD.D | DDD.D | DD.D | DDD.DDD | 2026WF | 2026-11-23 | 2568411 | 0.017169 | 6.682 | 21 | * | 26.1 | 20.9 | 10.9 | 2.756 | 2026VF18 | 2026-11-23 | 4013212 | 0.026827 | 10.440 | 16 | * | 26.7 | 21.0 | 7.5 | 3.297 | 2026WD | 2026-11-23 | 1706962 | 0.011410 | 4.441 | 14 | * | 27.0 | 19.3 | 13.9 | 3.027 | 2026VV11 | 2026-1",
+      "sample": "text: Last Update: 2026-11-30 16:57 UTC Object | | Miss Distance | Diameter | H | Max bright | Rel. vel | CAI index | Num/des. Name | Date | km | au | LD | m | *=Yes | mag | mag | km/s | | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | YYYY-MM-DD | DDDDDDD | D.DDDDDD | DD.DDD | NNNN | A | DD.D | DDD.D | DD.D | DDD.DDD | 2026WJ4 | 2026-11-30 | 110077 | 0.000736 | 0.286 | 1.7 | * | 31.6 | 17.1 | 7.0 | 2.874 | 2026WR4 | 2026-11-30 | 5431689 | 0.036309 | 14.130 | 19 | * | 26.3 | 20.8 | 7.5 | 3.348 | 2025CP1 | 2026-11-30 | 4939787 | 0.033020 | 12.851 | 6 | * | 28.7 | 24.1 | 10.8 | 4.934 | 2026WK4 | 2026-1",
       "decode": "gzip"
     },
     {
@@ -248,8 +248,8 @@
       "name": "Risk list",
       "url": "https://newton.spacedys.com/neodys/index.php?pc=4.1",
       "status": 200,
-      "elapsed_ms": 1803,
-      "bytes": 1340022,
+      "elapsed_ms": 1948,
+      "bytes": 1341820,
       "content_type": "text/html",
       "verdict": "pass",
       "checks_passed": [
@@ -267,7 +267,7 @@
       "name": "Near-Earth asteroid orbit file",
       "url": "https://www.minorplanetcenter.net/Extended_Files/nea_extended.json.gz",
       "status": 200,
-      "elapsed_ms": 1045,
+      "elapsed_ms": 967,
       "bytes": 21705525,
       "content_type": "application/x-gzip",
       "verdict": "pass",
@@ -287,15 +287,15 @@
       "name": "NEO Confirmation Page (unconfirmed objects)",
       "url": "https://www.minorplanetcenter.net/iau/NEO/neocp.txt",
       "status": 200,
-      "elapsed_ms": 408,
-      "bytes": 6223,
+      "elapsed_ms": 414,
+      "bytes": 6018,
       "content_type": "text/plain",
       "verdict": "pass",
       "checks_passed": [
         "status==200"
       ],
       "checks_failed": [],
-      "sample": "text: C1JE005 100 2026 11 23.5 8.9991 +16.4590 22.1 Updated Nov. 23.53 UT 8 0.05 24.4 0.220 Bas0046 100 2026 11 21.8 20.7725 +33.6885 19.4 Added Nov. 22.74 UT 3 0.02 18.2 1.910 C1JCYJ5 100 2026 11 22.5 9.9128 +28.0896 22.3 Updated Nov. 22.55 UT 8 0.03 21.3 1.207 C1JCGM5 100 2026 11 22.5 8.6575 +29.6452 21.9 Updated Nov. 22.54 UT 10 0.07 26.0 1.213 P22sGYW 100 2026 11 21.6 7.8455 +55.7704 20.6 Updated Nov. 23.18 UT 13 1.54 23.0 0.612 P12sGYA 95 2026 11 21.6 9.7290 +53.8936 21.3 Updated Nov. 22.45 UT 7 0.84 17.3 1.299 P12sGYy 100 2026 11 21.6 8.9069 +48.7541 21.0 Updated Nov. 22.68 UT 10 1.02 24.8 1.1"
+      "sample": "text: P22sZOV 75 2026 11 30.5 5.5803 -22.4808 21.6 Added Nov. 30.79 UT 4 0.03 18.9 0.304 A11KlTl 100 2026 11 30.3 0.3682 +20.8085 20.2 Added Nov. 30.79 UT 4 0.02 25.8 0.445 P12sZOM 79 2026 11 30.4 4.6642 -0.9804 21.8 Added Nov. 30.77 UT 3 0.04 22.4 0.350 P12sZOL 85 2026 11 30.4 4.1929 -1.7000 21.4 Added Nov. 30.77 UT 4 0.04 23.5 0.353 ZTF10I9 100 2026 11 27.4 2.4551 +21.4920 22.9 Added Nov. 30.70 UT 4 0.00 28.0 3.430 P12sZO4 96 2026 11 30.6 7.1397 +27.9816 20.4 Added Nov. 30.70 UT 3 0.02 19.2 0.148 P12sUQS 67 2026 11 30.6 5.1854 +14.8366 21.1 Added Nov. 30.67 UT 4 0.04 16.7 0.188 P22sUQv 100 2026 11"
     },
     {
       "source_id": "mpc",
@@ -303,7 +303,7 @@
       "name": "NEA orbits in MPCORB format",
       "url": "https://www.minorplanetcenter.net/iau/MPCORB/NEA.txt",
       "status": 200,
-      "elapsed_ms": 1254,
+      "elapsed_ms": 1013,
       "bytes": 4000000,
       "content_type": "text/plain",
       "verdict": "pass",
@@ -321,17 +321,17 @@
       "name": "Issued alerts, watches and warnings",
       "url": "https://services.swpc.noaa.gov/products/alerts.json",
       "status": 200,
-      "elapsed_ms": 107,
-      "bytes": 36943,
+      "elapsed_ms": 96,
+      "bytes": 35576,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=5 (got 61)"
+        "items>=5 (got 57)"
       ],
       "checks_failed": [],
-      "sample": "list[61], first keys: ['issue_datetime', 'message', 'product_id']",
+      "sample": "list[57], first keys: ['issue_datetime', 'message', 'product_id']",
       "decode": "gzip"
     },
     {
@@ -340,7 +340,7 @@
       "name": "NOAA R/S/G scales, observed + 3-day forecast",
       "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
       "status": 200,
-      "elapsed_ms": 22,
+      "elapsed_ms": 27,
       "bytes": 1096,
       "content_type": "application/json",
       "verdict": "pass",
@@ -359,7 +359,7 @@
       "name": "Planetary K index, 1-minute estimated",
       "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
       "status": 200,
-      "elapsed_ms": 25,
+      "elapsed_ms": 28,
       "bytes": 27925,
       "content_type": "application/json",
       "verdict": "pass",
@@ -379,16 +379,16 @@
       "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "status": 200,
       "elapsed_ms": 33,
-      "bytes": 656273,
+      "bytes": 655273,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=10 (got 2874)"
+        "items>=10 (got 2878)"
       ],
       "checks_failed": [],
-      "sample": "list[2874], first keys: ['electron_contaminaton', 'electron_correction', 'energy', 'flux', 'observed_flux', 'satellite', 'time_tag']",
+      "sample": "list[2878], first keys: ['electron_contaminaton', 'electron_correction', 'energy', 'flux', 'observed_flux', 'satellite', 'time_tag']",
       "decode": "gzip"
     },
     {
@@ -397,17 +397,17 @@
       "name": "GOES integral proton flux, 1-day",
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-1-day.json",
       "status": 200,
-      "elapsed_ms": 24,
-      "bytes": 242304,
+      "elapsed_ms": 37,
+      "bytes": 241439,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=10 (got 2296)"
+        "items>=10 (got 2288)"
       ],
       "checks_failed": [],
-      "sample": "list[2296], first keys: ['energy', 'flux', 'satellite', 'time_tag']",
+      "sample": "list[2288], first keys: ['energy', 'flux', 'satellite', 'time_tag']",
       "decode": "gzip"
     },
     {
@@ -416,17 +416,17 @@
       "name": "Real-time solar wind plasma (RTSW)",
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "status": 200,
-      "elapsed_ms": 33,
-      "bytes": 3039634,
+      "elapsed_ms": 35,
+      "bytes": 2959693,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=10 (got 4113)"
+        "items>=10 (got 4003)"
       ],
       "checks_failed": [],
-      "sample": "list[4113], first keys: ['active', 'alpha_density', 'alpha_sample_size', 'alpha_speed', 'alpha_temperature', 'alpha_vx_gse', 'alpha_vx_gsm', 'alpha_vy_gse']",
+      "sample": "list[4003], first keys: ['active', 'alpha_density', 'alpha_sample_size', 'alpha_speed', 'alpha_temperature', 'alpha_vx_gse', 'alpha_vx_gsm', 'alpha_vy_gse']",
       "decode": "gzip"
     },
     {
@@ -435,17 +435,17 @@
       "name": "Real-time interplanetary magnetic field (RTSW)",
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "status": 200,
-      "elapsed_ms": 37,
-      "bytes": 1728677,
+      "elapsed_ms": 40,
+      "bytes": 1682934,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=10 (got 4121)"
+        "items>=10 (got 4010)"
       ],
       "checks_failed": [],
-      "sample": "list[4121], first keys: ['active', 'bt', 'bx_gse', 'bx_gsm', 'by_gse', 'by_gsm', 'bz_gse', 'bz_gsm']",
+      "sample": "list[4010], first keys: ['active', 'bt', 'bx_gse', 'bx_gsm', 'by_gse', 'by_gsm', 'bz_gse', 'bz_gsm']",
       "decode": "gzip"
     },
     {
@@ -454,8 +454,8 @@
       "name": "OVATION aurora nowcast grid",
       "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
       "status": 200,
-      "elapsed_ms": 39,
-      "bytes": 918665,
+      "elapsed_ms": 36,
+      "bytes": 920335,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -475,7 +475,7 @@
       "name": "3-day space weather forecast (text product)",
       "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
       "status": 200,
-      "elapsed_ms": 25,
+      "elapsed_ms": 26,
       "bytes": 1919,
       "content_type": "text/plain",
       "verdict": "pass",
@@ -485,7 +485,7 @@
         "bytes>=500"
       ],
       "checks_failed": [],
-      "sample": "text: :Product: 3-Day Forecast :Issued: 2026 Nov 23 1230 UTC # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center # A. NOAA Geomagnetic Activity Observation and Forecast The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA Scale levels). The greatest expected 3 hr Kp for Nov 23-Nov 25 2026 is 4.00 (below NOAA Scale levels). NOAA Kp index breakdown Nov 23-Nov 25 2026 Nov 23 Nov 24 Nov 25 00-03UT 0.67 1.67 1.67 03-06UT 0.33 1.33 1.67 06-09UT 0.00 1.33 1.33 09-12UT 1.00 1.33 1.33 12-15UT 4.00 1.33 1.33 15-18UT 3.67 1.33 1.33 18-21UT 2.67 1.67 1.67 21-00UT 2.",
+      "sample": "text: :Product: 3-Day Forecast :Issued: 2026 Nov 30 1230 UTC # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center # A. NOAA Geomagnetic Activity Observation and Forecast The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA Scale levels). The greatest expected 3 hr Kp for Nov 30-Dec 02 2026 is 2.00 (below NOAA Scale levels). NOAA Kp index breakdown Nov 30-Dec 02 2026 Nov 30 Dec 01 Dec 02 00-03UT 1.00 1.67 1.67 03-06UT 2.00 1.67 1.33 06-09UT 1.33 1.67 1.33 09-12UT 1.33 1.33 1.33 12-15UT 1.00 1.33 1.33 15-18UT 2.00 0.67 1.33 18-21UT 1.33 0.67 1.67 21-00UT 2.",
       "decode": "gzip"
     },
     {
@@ -494,7 +494,7 @@
       "name": "Observed solar cycle indices",
       "url": "https://services.swpc.noaa.gov/json/solar-cycle/observed-solar-cycle-indices.json",
       "status": 200,
-      "elapsed_ms": 152,
+      "elapsed_ms": 26,
       "bytes": 512601,
       "content_type": "application/json",
       "verdict": "pass",
@@ -513,7 +513,7 @@
       "name": "CME analyses (CCMC host, keyless)",
       "url": "https://kauai.ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2024-05-01&endDate=2024-05-15&mostAccurateOnly=true",
       "status": null,
-      "elapsed_ms": 45311,
+      "elapsed_ms": 45193,
       "bytes": 0,
       "content_type": null,
       "verdict": "fail",
@@ -543,7 +543,7 @@
       "name": "Solar flares (CCMC host, keyless)",
       "url": "https://kauai.ccmc.gsfc.nasa.gov/DONKI/WS/get/FLR?startDate=2024-05-01&endDate=2024-05-15",
       "status": null,
-      "elapsed_ms": 45013,
+      "elapsed_ms": 45037,
       "bytes": 0,
       "content_type": null,
       "verdict": "fail",
@@ -573,7 +573,7 @@
       "name": "CME list via api.nasa.gov mirror",
       "url": "https://api.nasa.gov/DONKI/CME?startDate=2024-05-01&endDate=2024-05-10&api_key=DEMO_KEY",
       "status": 200,
-      "elapsed_ms": 484,
+      "elapsed_ms": 253,
       "bytes": 132244,
       "content_type": "application/json",
       "verdict": "pass",
@@ -592,7 +592,7 @@
       "name": "Kp index web service",
       "url": "https://kp.gfz.de/app/json/?start=2024-05-01T00%3A00%3A00Z&end=2024-05-15T00%3A00%3A00Z&index=Kp&status=def",
       "status": 200,
-      "elapsed_ms": 950,
+      "elapsed_ms": 1025,
       "bytes": 3972,
       "content_type": "application/json",
       "verdict": "pass",
@@ -610,8 +610,8 @@
       "name": "Kp/ap/Ap/SN/F10.7 since 1932 (flat file)",
       "url": "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt",
       "status": 200,
-      "elapsed_ms": 1753,
-      "bytes": 5514532,
+      "elapsed_ms": 2151,
+      "bytes": 5515645,
       "content_type": "text/plain",
       "verdict": "pass",
       "checks_passed": [
@@ -628,8 +628,8 @@
       "name": "Estimated international sunspot number, current month",
       "url": "https://www.sidc.be/SILSO/DATA/EISN/EISN_current.csv",
       "status": 200,
-      "elapsed_ms": 847,
-      "bytes": 1058,
+      "elapsed_ms": 821,
+      "bytes": 1380,
       "content_type": "text/csv",
       "verdict": "pass",
       "checks_passed": [
@@ -637,7 +637,7 @@
         "bytes>=100"
       ],
       "checks_failed": [],
-      "sample": "text: 2026, 11, 01, 2026.834, 33, 5.2, 25, 31, 2026, 11, 02, 2026.837, 48, 7.0, 23, 28, 2026, 11, 03, 2026.840, 45, 7.7, 19, 21, 2026, 11, 04, 2026.842, 75, 14.1, 17, 23, 2026, 11, 05, 2026.845, 98, 6.7, 23, 34, 2026, 11, 06, 2026.848, 113, 14.5, 20, 27, 2026, 11, 07, 2026.851, 97, 10.8, 9, 15, 2026, 11, 08, 2026.853, 73, 6.4, 20, 24, 2026, 11, 09, 2026.856, 93, 6.9, 19, 26, 2026, 11, 10, 2026.859, 106, 15.0, 18, 22, 2026, 11, 11, 2026.862, 121, 9.2, 12, 18, 2026, 11, 12, 2026.864, 108, 12.6, 21, 25, 2026, 11, 13, 2026.867, 136, 8.9, 26, 36, 2026, 11, 14, 2026.870, 121, 10.4, 26, 31, 2026, 11, 15, 2"
+      "sample": "text: 2026, 11, 01, 2026.834, 33, 5.0, 27, 34, 2026, 11, 02, 2026.837, 48, 8.0, 26, 32, 2026, 11, 03, 2026.840, 45, 7.4, 21, 23, 2026, 11, 04, 2026.842, 76, 15.3, 19, 25, 2026, 11, 05, 2026.845, 99, 6.9, 25, 36, 2026, 11, 06, 2026.848, 111, 15.4, 22, 29, 2026, 11, 07, 2026.851, 92, 14.2, 13, 19, 2026, 11, 08, 2026.853, 74, 6.4, 22, 27, 2026, 11, 09, 2026.856, 92, 7.6, 22, 29, 2026, 11, 10, 2026.859, 105, 14.6, 20, 25, 2026, 11, 11, 2026.862, 122, 9.4, 13, 20, 2026, 11, 12, 2026.864, 110, 13.1, 24, 29, 2026, 11, 13, 2026.867, 138, 10.4, 30, 40, 2026, 11, 14, 2026.870, 120, 11.2, 30, 35, 2026, 11, 15,"
     },
     {
       "source_id": "silso",
@@ -645,7 +645,7 @@
       "name": "Daily total sunspot number since 1818",
       "url": "https://www.sidc.be/SILSO/DATA/SN_d_tot_V2.0.csv",
       "status": 200,
-      "elapsed_ms": 2123,
+      "elapsed_ms": 1822,
       "bytes": 2898450,
       "content_type": "text/csv",
       "verdict": "pass",
@@ -662,7 +662,7 @@
       "name": "Flare events from the HEK query interface",
       "url": "https://www.lmsal.com/hek/her?cosec=2&cmd=search&type=column&event_type=fl&event_starttime=2024-05-08T00%3A00%3A00&event_endtime=2024-05-12T00%3A00%3A00&event_coordsys=helioprojective&x1=-1200&x2=1200&y1=-1200&y2=1200&result_limit=10&return=event_starttime%2Cevent_peaktime%2Cfl_goescls%2Car_noaanum%2Cfrm_name",
       "status": 200,
-      "elapsed_ms": 957,
+      "elapsed_ms": 899,
       "bytes": 1626,
       "content_type": "application/json",
       "verdict": "pass",
@@ -680,8 +680,8 @@
       "name": "Data-source freshness",
       "url": "https://api.helioviewer.org/v2/getStatus/",
       "status": 200,
-      "elapsed_ms": 468,
-      "bytes": 1794,
+      "elapsed_ms": 480,
+      "bytes": 1791,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -699,7 +699,7 @@
       "name": "Closest LASCO C3 image to a time",
       "url": "https://api.helioviewer.org/v2/getClosestImage/?date=2024-05-10T12%3A00%3A00Z&sourceId=5",
       "status": 200,
-      "elapsed_ms": 604,
+      "elapsed_ms": 715,
       "bytes": 282,
       "content_type": "application/json",
       "verdict": "pass",
@@ -718,8 +718,8 @@
       "name": "Dataset catalog",
       "url": "https://cdaweb.gsfc.nasa.gov/hapi/catalog",
       "status": 200,
-      "elapsed_ms": 537,
-      "bytes": 108721,
+      "elapsed_ms": 548,
+      "bytes": 108802,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -737,7 +737,7 @@
       "name": "OMNI 1-hour solar wind sample",
       "url": "https://cdaweb.gsfc.nasa.gov/hapi/data?id=OMNI2_H0_MRG1HR&parameters=DST1800&time.min=2024-05-09T00%3A00%3A00Z&time.max=2024-05-12T00%3A00%3A00Z&format=csv",
       "status": 200,
-      "elapsed_ms": 716,
+      "elapsed_ms": 676,
       "bytes": 2143,
       "content_type": "text/csv",
       "verdict": "pass",
@@ -754,8 +754,8 @@
       "name": "Penticton F10.7 solar radio flux",
       "url": "https://lasp.colorado.edu/lisird/latis/dap/penticton_radio_flux.json?time>=2024-05-01",
       "status": 200,
-      "elapsed_ms": 3025,
-      "bytes": 198838,
+      "elapsed_ms": 2485,
+      "bytes": 200293,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -773,17 +773,18 @@
       "name": "GP elements for objects launched in the last 30 days",
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=last-30-days&FORMAT=json",
       "status": 200,
-      "elapsed_ms": 1866,
-      "bytes": 72881,
+      "elapsed_ms": 139,
+      "bytes": 75784,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=1 (got 172)"
+        "items>=1 (got 179)"
       ],
       "checks_failed": [],
-      "sample": "list[172], first keys: ['ARG_OF_PERICENTER', 'BSTAR', 'CLASSIFICATION_TYPE', 'ECCENTRICITY', 'ELEMENT_SET_NO', 'EPHEMERIS_TYPE', 'EPOCH', 'INCLINATION']"
+      "sample": "list[179], first keys: ['ARG_OF_PERICENTER', 'BSTAR', 'CLASSIFICATION_TYPE', 'ECCENTRICITY', 'ELEMENT_SET_NO', 'EPHEMERIS_TYPE', 'EPOCH', 'INCLINATION']",
+      "decode": "gzip"
     },
     {
       "source_id": "celestrak",
@@ -791,17 +792,18 @@
       "name": "Satellite catalogue (payloads, rocket bodies, debris)",
       "url": "https://celestrak.org/satcat/records.php?GROUP=last-30-days&FORMAT=json",
       "status": 200,
-      "elapsed_ms": 998,
-      "bytes": 72367,
+      "elapsed_ms": 145,
+      "bytes": 74690,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
         "status==200",
         "valid JSON",
-        "items>=1 (got 218)"
+        "items>=1 (got 225)"
       ],
       "checks_failed": [],
-      "sample": "list[218], first keys: ['APOGEE', 'DATA_STATUS_CODE', 'DECAY_DATE', 'INCLINATION', 'LAUNCH_DATE', 'LAUNCH_SITE', 'NORAD_CAT_ID', 'OBJECT_ID']"
+      "sample": "list[225], first keys: ['APOGEE', 'DATA_STATUS_CODE', 'DECAY_DATE', 'INCLINATION', 'LAUNCH_DATE', 'LAUNCH_SITE', 'NORAD_CAT_ID', 'OBJECT_ID']",
+      "decode": "gzip"
     },
     {
       "source_id": "celestrak",
@@ -809,8 +811,8 @@
       "name": "Space-weather indices for drag modelling",
       "url": "https://celestrak.org/SpaceData/SW-Last5Years.csv",
       "status": 200,
-      "elapsed_ms": 417,
-      "bytes": 266964,
+      "elapsed_ms": 74,
+      "bytes": 267715,
       "content_type": "application/octet-stream",
       "verdict": "pass",
       "checks_passed": [
@@ -826,7 +828,7 @@
       "name": "SOCRATES conjunction screening",
       "url": "https://celestrak.org/SOCRATES/",
       "status": 200,
-      "elapsed_ms": 624,
+      "elapsed_ms": 45,
       "bytes": 20619,
       "content_type": "text/html",
       "verdict": "pass",
@@ -835,7 +837,8 @@
         "bytes>=2000"
       ],
       "checks_failed": [],
-      "sample": "text: <!DOCTYPE html> <html> <head> <title>CelesTrak: SOCRATES Plus</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"stylesheet\" href=\"/web/bootstrap4/css/bootstrap.min.css\"> <script src=\"/web/jquery/jquery-3.7.1.min.js\"></script> <script src=\"/web/popper/umd/popper.min.js\"></script> <!-- <script src=\"https://unpkg.com/@popperjs/core@2\"></script> --> <script src=\"/web/bootstrap4/js/bootstrap.min.js\"></script> <link rel=\"stylesheet\" type=\"text/css\" href=\"/new-site.css\"> </head> <body> <div class=container> <nav class=\"navbar navbar-expand-lg lightBG navbar-light"
+      "sample": "text: <!DOCTYPE html> <html> <head> <title>CelesTrak: SOCRATES Plus</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"stylesheet\" href=\"/web/bootstrap4/css/bootstrap.min.css\"> <script src=\"/web/jquery/jquery-3.7.1.min.js\"></script> <script src=\"/web/popper/umd/popper.min.js\"></script> <!-- <script src=\"https://unpkg.com/@popperjs/core@2\"></script> --> <script src=\"/web/bootstrap4/js/bootstrap.min.js\"></script> <link rel=\"stylesheet\" type=\"text/css\" href=\"/new-site.css\"> </head> <body> <div class=container> <nav class=\"navbar navbar-expand-lg lightBG navbar-light",
+      "decode": "gzip"
     },
     {
       "source_id": "space_track",
@@ -843,7 +846,7 @@
       "name": "Service liveness (unauthenticated login endpoint)",
       "url": "https://www.space-track.org/ajaxauth/login",
       "status": 200,
-      "elapsed_ms": 373,
+      "elapsed_ms": 457,
       "bytes": 0,
       "content_type": "application/csv",
       "verdict": "pass",
@@ -859,7 +862,7 @@
       "name": "Objects endpoint without a token (expects rejection)",
       "url": "https://discosweb.esoc.esa.int/api/objects",
       "status": 401,
-      "elapsed_ms": 827,
+      "elapsed_ms": 849,
       "bytes": 118,
       "content_type": "application/json",
       "verdict": "pass",
@@ -876,7 +879,7 @@
       "name": "Reentry predictions index",
       "url": "https://aerospace.org/reentries",
       "status": 403,
-      "elapsed_ms": 97,
+      "elapsed_ms": 191,
       "bytes": 5569,
       "content_type": "text/html",
       "verdict": "fail",
@@ -886,7 +889,7 @@
       "checks_failed": [
         "status 403 != 200"
       ],
-      "sample": "text: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-WrY9lObMbQxNzNqTjsWEGM&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges",
+      "sample": "text: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-psGOz1wKo0Mc6FhTxwmg50&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges",
       "decode": "gzip"
     },
     {
@@ -895,7 +898,7 @@
       "name": "Current in-orbit catalogue",
       "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
       "status": 200,
-      "elapsed_ms": 975,
+      "elapsed_ms": 897,
       "bytes": 4000000,
       "content_type": "text/tab-separated-values",
       "verdict": "pass",
@@ -904,7 +907,7 @@
         "bytes>=100000"
       ],
       "checks_failed": [],
-      "sample": "text: #JCAT Satcat Launch_Tag Piece Type Name PLName LDate Parent SDate Primary DDate Status Dest Owner State Manufacturer Bus Motor Mass MassFlag DryMass DryFlag TotMass TotFlag Length LFlag Diameter DFlag Span SpanFlag Shape ODate Perigee PF Apogee AF Inc IF OpOrbit OQUAL AltNames # Updated 2026 Nov 23 0026:10 S00001 00001 1957 ALP 1957 ALP 1 R2 8K71PS No. M1-10 Stage 2 8K71A M1-10 (M1-1PS) 1957 Oct 4 - 1957 Oct 4 1933 Earth 1957 Dec 1 1000? R - OKB1 SU OKB1 Blok-A - 7790 7790 7800 ? 28.0 2.6 28.0 Cyl 1957 Oct 4 214 938 65.10 LLEO/I - - S00002 00002 1957 ALP 1957 ALP 2 P 1-y ISZ PS-1 1957 Oct 4 S0",
+      "sample": "text: #JCAT Satcat Launch_Tag Piece Type Name PLName LDate Parent SDate Primary DDate Status Dest Owner State Manufacturer Bus Motor Mass MassFlag DryMass DryFlag TotMass TotFlag Length LFlag Diameter DFlag Span SpanFlag Shape ODate Perigee PF Apogee AF Inc IF OpOrbit OQUAL AltNames # Updated 2026 Nov 30 1741:36 S00001 00001 1957 ALP 1957 ALP 1 R2 8K71PS No. M1-10 Stage 2 8K71A M1-10 (M1-1PS) 1957 Oct 4 - 1957 Oct 4 1933 Earth 1957 Dec 1 1000? R - OKB1 SU OKB1 Blok-A - 7790 7790 7800 ? 28.0 2.6 28.0 Cyl 1957 Oct 4 214 938 65.10 LLEO/I - - S00002 00002 1957 ALP 1957 ALP 2 P 1-y ISZ PS-1 1957 Oct 4 S0",
       "truncated": true
     },
     {
@@ -913,7 +916,7 @@
       "name": "Open API without a key (expects rejection or error payload)",
       "url": "https://www.amsmeteors.org/members/api/open_api/get_events?year=2024",
       "status": 410,
-      "elapsed_ms": 66,
+      "elapsed_ms": 85,
       "bytes": 0,
       "content_type": "",
       "verdict": "fail",
@@ -930,7 +933,7 @@
       "name": "Monthly trajectory summary files",
       "url": "https://globalmeteornetwork.org/data/traj_summary_data/monthly/",
       "status": 200,
-      "elapsed_ms": 425,
+      "elapsed_ms": 271,
       "bytes": 12101,
       "content_type": "text/html",
       "verdict": "pass",
@@ -948,8 +951,8 @@
       "name": "Circulars archive",
       "url": "https://gcn.nasa.gov/circulars",
       "status": 200,
-      "elapsed_ms": 585,
-      "bytes": 58378,
+      "elapsed_ms": 445,
+      "bytes": 58779,
       "content_type": "text/html",
       "verdict": "pass",
       "checks_passed": [
@@ -966,7 +969,7 @@
       "name": "TAP schema \u2014 available tables",
       "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/tables",
       "status": 200,
-      "elapsed_ms": 8590,
+      "elapsed_ms": 8596,
       "bytes": 4000000,
       "content_type": "text/xml",
       "verdict": "pass",
@@ -984,8 +987,8 @@
       "name": "Open events",
       "url": "https://eonet.gsfc.nasa.gov/api/v3/events?limit=10&status=open",
       "status": 200,
-      "elapsed_ms": 650,
-      "bytes": 14622,
+      "elapsed_ms": 5367,
+      "bytes": 7012,
       "content_type": "application/rss+xml",
       "verdict": "pass",
       "checks_passed": [
@@ -1003,8 +1006,8 @@
       "name": "Recent significant events",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=10&minmagnitude=5&orderby=time",
       "status": 200,
-      "elapsed_ms": 99,
-      "bytes": 7569,
+      "elapsed_ms": 58,
+      "bytes": 7793,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -1024,8 +1027,8 @@
       "name": "Available observatories",
       "url": "https://sscweb.gsfc.nasa.gov/WS/sscr/2/observatories",
       "status": 200,
-      "elapsed_ms": 404,
-      "bytes": 101077,
+      "elapsed_ms": 398,
+      "bytes": 101353,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -1043,8 +1046,8 @@
       "name": "ISS position now",
       "url": "https://api.wheretheiss.at/v1/satellites/25544",
       "status": 200,
-      "elapsed_ms": 2187,
-      "bytes": 311,
+      "elapsed_ms": 3101,
+      "bytes": 313,
       "content_type": "application/json",
       "verdict": "pass",
       "checks_passed": [
@@ -1068,8 +1071,8 @@
         "name": "Close-approach data (next 60 days, inside 0.05 au)",
         "url": "https://ssd-api.jpl.nasa.gov/cad.api?date-min=now&date-max=%2B60&dist-max=0.05&sort=dist&limit=20",
         "status": 200,
-        "elapsed_ms": 49,
-        "bytes": 3717,
+        "elapsed_ms": 63,
+        "bytes": 3728,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1089,8 +1092,8 @@
         "name": "Impact-risk table (Palermo scale >= -5)",
         "url": "https://ssd-api.jpl.nasa.gov/sentry.api?ps-min=-5",
         "status": 200,
-        "elapsed_ms": 29,
-        "bytes": 56252,
+        "elapsed_ms": 48,
+        "bytes": 55974,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1109,7 +1112,7 @@
         "name": "Bolide / fireball detections",
         "url": "https://ssd-api.jpl.nasa.gov/fireball.api?limit=10&sort=-date",
         "status": 200,
-        "elapsed_ms": 19,
+        "elapsed_ms": 24,
         "bytes": 897,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1130,7 +1133,7 @@
         "name": "Bulk query \u2014 potentially hazardous asteroids",
         "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=full_name%2CH%2Cdiameter%2Cmoid%2Cclass&sb-group=pha&limit=10",
         "status": 200,
-        "elapsed_ms": 3497,
+        "elapsed_ms": 3392,
         "bytes": 750,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1150,8 +1153,8 @@
         "name": "Scout \u2014 imminent-impactor hazard assessment",
         "url": "https://ssd-api.jpl.nasa.gov/scout.api",
         "status": 200,
-        "elapsed_ms": 32,
-        "bytes": 22683,
+        "elapsed_ms": 26,
+        "bytes": 21625,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1171,7 +1174,7 @@
         "name": "Observer table for 99942 Apophis",
         "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND='99942'&OBJ_DATA='NO'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='500%40399'&START_TIME='2026-01-01'&STOP_TIME='2026-01-02'&STEP_SIZE='1+d'",
         "status": 200,
-        "elapsed_ms": 262,
+        "elapsed_ms": 196,
         "bytes": 37842,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1192,7 +1195,7 @@
         "name": "Close approaches for a date range",
         "url": "https://api.nasa.gov/neo/rest/v1/feed?start_date=2026-09-01&end_date=2026-09-03&api_key=DEMO_KEY",
         "status": 200,
-        "elapsed_ms": 3044,
+        "elapsed_ms": 563,
         "bytes": 22280,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1212,7 +1215,7 @@
         "name": "Catalogue statistics",
         "url": "https://api.nasa.gov/neo/rest/v1/stats?api_key=DEMO_KEY",
         "status": 200,
-        "elapsed_ms": 2652,
+        "elapsed_ms": 177,
         "bytes": 220,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1234,8 +1237,8 @@
         "name": "Full NEA list (documented automated-data-access endpoint)",
         "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=allneo.lst",
         "status": 200,
-        "elapsed_ms": 1411,
-        "bytes": 1338146,
+        "elapsed_ms": 1546,
+        "bytes": 1339696,
         "content_type": "text/plain",
         "verdict": "pass",
         "checks_passed": [
@@ -1252,8 +1255,8 @@
         "name": "Risk list (flat file)",
         "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=esa_risk_list",
         "status": 200,
-        "elapsed_ms": 1015,
-        "bytes": 301818,
+        "elapsed_ms": 1068,
+        "bytes": 301954,
         "content_type": "text/plain",
         "verdict": "pass",
         "checks_passed": [
@@ -1261,7 +1264,7 @@
           "bytes>=2000"
         ],
         "checks_failed": [],
-        "sample": "text: Last Update: 2026-11-23 13:22 UTC Object | Diameter | VI Max | VIs | Num/des. Name | m | *=Y | Date/Time | IP max | PS max |TS | Vel km/s | Years | IP cum | PS cum | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | NNNN | A | YYYY-MM-DD HH:MM | EEEEEEEE | NNN.NN | NN | NNN.NN | YYYY-YYYY | EEEEEEEE | NNN.NN | 2008JL3 | 30 | * | 2027-05-01 09:05 | 1.66E-4 | -2.10 | 0 | 14.01 | 2027-2126 | 1.84E-4 | -2.10 | 2023VD3 | 14 | * | 2034-11-08 17:08 | 2.35E-3 | -2.61 | 0 | 21.01 | 2034-2039 | 2.35E-3 | -2.61 | 2023TB2 | 60 | * | 2126-09-01 21:40 | 7.30E-4 | -2.92 |n/a | 13.11 | 2107-2126 | 8.26E-4 | -2.86 | 2025OB | 19",
+        "sample": "text: Last Update: 2026-11-30 14:36 UTC Object | Diameter | VI Max | VIs | Num/des. Name | m | *=Y | Date/Time | IP max | PS max |TS | Vel km/s | Years | IP cum | PS cum | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | NNNN | A | YYYY-MM-DD HH:MM | EEEEEEEE | NNN.NN | NN | NNN.NN | YYYY-YYYY | EEEEEEEE | NNN.NN | 2008JL3 | 30 | * | 2027-05-01 09:05 | 1.66E-4 | -2.10 | 0 | 14.01 | 2027-2126 | 1.84E-4 | -2.10 | 2023VD3 | 14 | * | 2034-11-08 17:08 | 2.35E-3 | -2.61 | 0 | 21.01 | 2034-2039 | 2.35E-3 | -2.61 | 2023TB2 | 60 | * | 2126-09-01 21:40 | 7.30E-4 | -2.92 |n/a | 13.11 | 2107-2126 | 8.26E-4 | -2.86 | 2025OB | 19",
         "decode": "gzip"
       },
       {
@@ -1270,7 +1273,7 @@
         "name": "Observation priority list",
         "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=esa_priority_neo_list",
         "status": 200,
-        "elapsed_ms": 542,
+        "elapsed_ms": 663,
         "bytes": 0,
         "content_type": "",
         "verdict": "fail",
@@ -1288,8 +1291,8 @@
         "name": "Upcoming close approaches",
         "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=esa_upcoming_close_app",
         "status": 200,
-        "elapsed_ms": 567,
-        "bytes": 25012,
+        "elapsed_ms": 705,
+        "bytes": 25150,
         "content_type": "text/plain",
         "verdict": "pass",
         "checks_passed": [
@@ -1297,7 +1300,7 @@
           "bytes>=500"
         ],
         "checks_failed": [],
-        "sample": "text: Last Update: 2026-11-23 15:58 UTC Object | | Miss Distance | Diameter | H | Max bright | Rel. vel | CAI index | Num/des. Name | Date | km | au | LD | m | *=Yes | mag | mag | km/s | | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | YYYY-MM-DD | DDDDDDD | D.DDDDDD | DD.DDD | NNNN | A | DD.D | DDD.D | DD.D | DDD.DDD | 2026WF | 2026-11-23 | 2568411 | 0.017169 | 6.682 | 21 | * | 26.1 | 20.9 | 10.9 | 2.756 | 2026VF18 | 2026-11-23 | 4013212 | 0.026827 | 10.440 | 16 | * | 26.7 | 21.0 | 7.5 | 3.297 | 2026WD | 2026-11-23 | 1706962 | 0.011410 | 4.441 | 14 | * | 27.0 | 19.3 | 13.9 | 3.027 | 2026VV11 | 2026-1",
+        "sample": "text: Last Update: 2026-11-30 16:57 UTC Object | | Miss Distance | Diameter | H | Max bright | Rel. vel | CAI index | Num/des. Name | Date | km | au | LD | m | *=Yes | mag | mag | km/s | | AAAAAAAAAAAA AAAAAAAAAAAAAAAA | YYYY-MM-DD | DDDDDDD | D.DDDDDD | DD.DDD | NNNN | A | DD.D | DDD.D | DD.D | DDD.DDD | 2026WJ4 | 2026-11-30 | 110077 | 0.000736 | 0.286 | 1.7 | * | 31.6 | 17.1 | 7.0 | 2.874 | 2026WR4 | 2026-11-30 | 5431689 | 0.036309 | 14.130 | 19 | * | 26.3 | 20.8 | 7.5 | 3.348 | 2025CP1 | 2026-11-30 | 4939787 | 0.033020 | 12.851 | 6 | * | 28.7 | 24.1 | 10.8 | 4.934 | 2026WK4 | 2026-1",
         "decode": "gzip"
       }
     ],
@@ -1308,8 +1311,8 @@
         "name": "Risk list",
         "url": "https://newton.spacedys.com/neodys/index.php?pc=4.1",
         "status": 200,
-        "elapsed_ms": 1803,
-        "bytes": 1340022,
+        "elapsed_ms": 1948,
+        "bytes": 1341820,
         "content_type": "text/html",
         "verdict": "pass",
         "checks_passed": [
@@ -1329,7 +1332,7 @@
         "name": "Near-Earth asteroid orbit file",
         "url": "https://www.minorplanetcenter.net/Extended_Files/nea_extended.json.gz",
         "status": 200,
-        "elapsed_ms": 1045,
+        "elapsed_ms": 967,
         "bytes": 21705525,
         "content_type": "application/x-gzip",
         "verdict": "pass",
@@ -1349,15 +1352,15 @@
         "name": "NEO Confirmation Page (unconfirmed objects)",
         "url": "https://www.minorplanetcenter.net/iau/NEO/neocp.txt",
         "status": 200,
-        "elapsed_ms": 408,
-        "bytes": 6223,
+        "elapsed_ms": 414,
+        "bytes": 6018,
         "content_type": "text/plain",
         "verdict": "pass",
         "checks_passed": [
           "status==200"
         ],
         "checks_failed": [],
-        "sample": "text: C1JE005 100 2026 11 23.5 8.9991 +16.4590 22.1 Updated Nov. 23.53 UT 8 0.05 24.4 0.220 Bas0046 100 2026 11 21.8 20.7725 +33.6885 19.4 Added Nov. 22.74 UT 3 0.02 18.2 1.910 C1JCYJ5 100 2026 11 22.5 9.9128 +28.0896 22.3 Updated Nov. 22.55 UT 8 0.03 21.3 1.207 C1JCGM5 100 2026 11 22.5 8.6575 +29.6452 21.9 Updated Nov. 22.54 UT 10 0.07 26.0 1.213 P22sGYW 100 2026 11 21.6 7.8455 +55.7704 20.6 Updated Nov. 23.18 UT 13 1.54 23.0 0.612 P12sGYA 95 2026 11 21.6 9.7290 +53.8936 21.3 Updated Nov. 22.45 UT 7 0.84 17.3 1.299 P12sGYy 100 2026 11 21.6 8.9069 +48.7541 21.0 Updated Nov. 22.68 UT 10 1.02 24.8 1.1"
+        "sample": "text: P22sZOV 75 2026 11 30.5 5.5803 -22.4808 21.6 Added Nov. 30.79 UT 4 0.03 18.9 0.304 A11KlTl 100 2026 11 30.3 0.3682 +20.8085 20.2 Added Nov. 30.79 UT 4 0.02 25.8 0.445 P12sZOM 79 2026 11 30.4 4.6642 -0.9804 21.8 Added Nov. 30.77 UT 3 0.04 22.4 0.350 P12sZOL 85 2026 11 30.4 4.1929 -1.7000 21.4 Added Nov. 30.77 UT 4 0.04 23.5 0.353 ZTF10I9 100 2026 11 27.4 2.4551 +21.4920 22.9 Added Nov. 30.70 UT 4 0.00 28.0 3.430 P12sZO4 96 2026 11 30.6 7.1397 +27.9816 20.4 Added Nov. 30.70 UT 3 0.02 19.2 0.148 P12sUQS 67 2026 11 30.6 5.1854 +14.8366 21.1 Added Nov. 30.67 UT 4 0.04 16.7 0.188 P22sUQv 100 2026 11"
       },
       {
         "source_id": "mpc",
@@ -1365,7 +1368,7 @@
         "name": "NEA orbits in MPCORB format",
         "url": "https://www.minorplanetcenter.net/iau/MPCORB/NEA.txt",
         "status": 200,
-        "elapsed_ms": 1254,
+        "elapsed_ms": 1013,
         "bytes": 4000000,
         "content_type": "text/plain",
         "verdict": "pass",
@@ -1385,17 +1388,17 @@
         "name": "Issued alerts, watches and warnings",
         "url": "https://services.swpc.noaa.gov/products/alerts.json",
         "status": 200,
-        "elapsed_ms": 107,
-        "bytes": 36943,
+        "elapsed_ms": 96,
+        "bytes": 35576,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=5 (got 61)"
+          "items>=5 (got 57)"
         ],
         "checks_failed": [],
-        "sample": "list[61], first keys: ['issue_datetime', 'message', 'product_id']",
+        "sample": "list[57], first keys: ['issue_datetime', 'message', 'product_id']",
         "decode": "gzip"
       },
       {
@@ -1404,7 +1407,7 @@
         "name": "NOAA R/S/G scales, observed + 3-day forecast",
         "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
         "status": 200,
-        "elapsed_ms": 22,
+        "elapsed_ms": 27,
         "bytes": 1096,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1423,7 +1426,7 @@
         "name": "Planetary K index, 1-minute estimated",
         "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
         "status": 200,
-        "elapsed_ms": 25,
+        "elapsed_ms": 28,
         "bytes": 27925,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1443,16 +1446,16 @@
         "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
         "status": 200,
         "elapsed_ms": 33,
-        "bytes": 656273,
+        "bytes": 655273,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=10 (got 2874)"
+          "items>=10 (got 2878)"
         ],
         "checks_failed": [],
-        "sample": "list[2874], first keys: ['electron_contaminaton', 'electron_correction', 'energy', 'flux', 'observed_flux', 'satellite', 'time_tag']",
+        "sample": "list[2878], first keys: ['electron_contaminaton', 'electron_correction', 'energy', 'flux', 'observed_flux', 'satellite', 'time_tag']",
         "decode": "gzip"
       },
       {
@@ -1461,17 +1464,17 @@
         "name": "GOES integral proton flux, 1-day",
         "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-1-day.json",
         "status": 200,
-        "elapsed_ms": 24,
-        "bytes": 242304,
+        "elapsed_ms": 37,
+        "bytes": 241439,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=10 (got 2296)"
+          "items>=10 (got 2288)"
         ],
         "checks_failed": [],
-        "sample": "list[2296], first keys: ['energy', 'flux', 'satellite', 'time_tag']",
+        "sample": "list[2288], first keys: ['energy', 'flux', 'satellite', 'time_tag']",
         "decode": "gzip"
       },
       {
@@ -1480,17 +1483,17 @@
         "name": "Real-time solar wind plasma (RTSW)",
         "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
         "status": 200,
-        "elapsed_ms": 33,
-        "bytes": 3039634,
+        "elapsed_ms": 35,
+        "bytes": 2959693,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=10 (got 4113)"
+          "items>=10 (got 4003)"
         ],
         "checks_failed": [],
-        "sample": "list[4113], first keys: ['active', 'alpha_density', 'alpha_sample_size', 'alpha_speed', 'alpha_temperature', 'alpha_vx_gse', 'alpha_vx_gsm', 'alpha_vy_gse']",
+        "sample": "list[4003], first keys: ['active', 'alpha_density', 'alpha_sample_size', 'alpha_speed', 'alpha_temperature', 'alpha_vx_gse', 'alpha_vx_gsm', 'alpha_vy_gse']",
         "decode": "gzip"
       },
       {
@@ -1499,17 +1502,17 @@
         "name": "Real-time interplanetary magnetic field (RTSW)",
         "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
         "status": 200,
-        "elapsed_ms": 37,
-        "bytes": 1728677,
+        "elapsed_ms": 40,
+        "bytes": 1682934,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=10 (got 4121)"
+          "items>=10 (got 4010)"
         ],
         "checks_failed": [],
-        "sample": "list[4121], first keys: ['active', 'bt', 'bx_gse', 'bx_gsm', 'by_gse', 'by_gsm', 'bz_gse', 'bz_gsm']",
+        "sample": "list[4010], first keys: ['active', 'bt', 'bx_gse', 'bx_gsm', 'by_gse', 'by_gsm', 'bz_gse', 'bz_gsm']",
         "decode": "gzip"
       },
       {
@@ -1518,8 +1521,8 @@
         "name": "OVATION aurora nowcast grid",
         "url": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json",
         "status": 200,
-        "elapsed_ms": 39,
-        "bytes": 918665,
+        "elapsed_ms": 36,
+        "bytes": 920335,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1539,7 +1542,7 @@
         "name": "3-day space weather forecast (text product)",
         "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
         "status": 200,
-        "elapsed_ms": 25,
+        "elapsed_ms": 26,
         "bytes": 1919,
         "content_type": "text/plain",
         "verdict": "pass",
@@ -1549,7 +1552,7 @@
           "bytes>=500"
         ],
         "checks_failed": [],
-        "sample": "text: :Product: 3-Day Forecast :Issued: 2026 Nov 23 1230 UTC # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center # A. NOAA Geomagnetic Activity Observation and Forecast The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA Scale levels). The greatest expected 3 hr Kp for Nov 23-Nov 25 2026 is 4.00 (below NOAA Scale levels). NOAA Kp index breakdown Nov 23-Nov 25 2026 Nov 23 Nov 24 Nov 25 00-03UT 0.67 1.67 1.67 03-06UT 0.33 1.33 1.67 06-09UT 0.00 1.33 1.33 09-12UT 1.00 1.33 1.33 12-15UT 4.00 1.33 1.33 15-18UT 3.67 1.33 1.33 18-21UT 2.67 1.67 1.67 21-00UT 2.",
+        "sample": "text: :Product: 3-Day Forecast :Issued: 2026 Nov 30 1230 UTC # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center # A. NOAA Geomagnetic Activity Observation and Forecast The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA Scale levels). The greatest expected 3 hr Kp for Nov 30-Dec 02 2026 is 2.00 (below NOAA Scale levels). NOAA Kp index breakdown Nov 30-Dec 02 2026 Nov 30 Dec 01 Dec 02 00-03UT 1.00 1.67 1.67 03-06UT 2.00 1.67 1.33 06-09UT 1.33 1.67 1.33 09-12UT 1.33 1.33 1.33 12-15UT 1.00 1.33 1.33 15-18UT 2.00 0.67 1.33 18-21UT 1.33 0.67 1.67 21-00UT 2.",
         "decode": "gzip"
       },
       {
@@ -1558,7 +1561,7 @@
         "name": "Observed solar cycle indices",
         "url": "https://services.swpc.noaa.gov/json/solar-cycle/observed-solar-cycle-indices.json",
         "status": 200,
-        "elapsed_ms": 152,
+        "elapsed_ms": 26,
         "bytes": 512601,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1579,7 +1582,7 @@
         "name": "CME analyses (CCMC host, keyless)",
         "url": "https://kauai.ccmc.gsfc.nasa.gov/DONKI/WS/get/CMEAnalysis?startDate=2024-05-01&endDate=2024-05-15&mostAccurateOnly=true",
         "status": null,
-        "elapsed_ms": 45311,
+        "elapsed_ms": 45193,
         "bytes": 0,
         "content_type": null,
         "verdict": "fail",
@@ -1609,7 +1612,7 @@
         "name": "Solar flares (CCMC host, keyless)",
         "url": "https://kauai.ccmc.gsfc.nasa.gov/DONKI/WS/get/FLR?startDate=2024-05-01&endDate=2024-05-15",
         "status": null,
-        "elapsed_ms": 45013,
+        "elapsed_ms": 45037,
         "bytes": 0,
         "content_type": null,
         "verdict": "fail",
@@ -1639,7 +1642,7 @@
         "name": "CME list via api.nasa.gov mirror",
         "url": "https://api.nasa.gov/DONKI/CME?startDate=2024-05-01&endDate=2024-05-10&api_key=DEMO_KEY",
         "status": 200,
-        "elapsed_ms": 484,
+        "elapsed_ms": 253,
         "bytes": 132244,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1660,7 +1663,7 @@
         "name": "Kp index web service",
         "url": "https://kp.gfz.de/app/json/?start=2024-05-01T00%3A00%3A00Z&end=2024-05-15T00%3A00%3A00Z&index=Kp&status=def",
         "status": 200,
-        "elapsed_ms": 950,
+        "elapsed_ms": 1025,
         "bytes": 3972,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1678,8 +1681,8 @@
         "name": "Kp/ap/Ap/SN/F10.7 since 1932 (flat file)",
         "url": "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt",
         "status": 200,
-        "elapsed_ms": 1753,
-        "bytes": 5514532,
+        "elapsed_ms": 2151,
+        "bytes": 5515645,
         "content_type": "text/plain",
         "verdict": "pass",
         "checks_passed": [
@@ -1698,8 +1701,8 @@
         "name": "Estimated international sunspot number, current month",
         "url": "https://www.sidc.be/SILSO/DATA/EISN/EISN_current.csv",
         "status": 200,
-        "elapsed_ms": 847,
-        "bytes": 1058,
+        "elapsed_ms": 821,
+        "bytes": 1380,
         "content_type": "text/csv",
         "verdict": "pass",
         "checks_passed": [
@@ -1707,7 +1710,7 @@
           "bytes>=100"
         ],
         "checks_failed": [],
-        "sample": "text: 2026, 11, 01, 2026.834, 33, 5.2, 25, 31, 2026, 11, 02, 2026.837, 48, 7.0, 23, 28, 2026, 11, 03, 2026.840, 45, 7.7, 19, 21, 2026, 11, 04, 2026.842, 75, 14.1, 17, 23, 2026, 11, 05, 2026.845, 98, 6.7, 23, 34, 2026, 11, 06, 2026.848, 113, 14.5, 20, 27, 2026, 11, 07, 2026.851, 97, 10.8, 9, 15, 2026, 11, 08, 2026.853, 73, 6.4, 20, 24, 2026, 11, 09, 2026.856, 93, 6.9, 19, 26, 2026, 11, 10, 2026.859, 106, 15.0, 18, 22, 2026, 11, 11, 2026.862, 121, 9.2, 12, 18, 2026, 11, 12, 2026.864, 108, 12.6, 21, 25, 2026, 11, 13, 2026.867, 136, 8.9, 26, 36, 2026, 11, 14, 2026.870, 121, 10.4, 26, 31, 2026, 11, 15, 2"
+        "sample": "text: 2026, 11, 01, 2026.834, 33, 5.0, 27, 34, 2026, 11, 02, 2026.837, 48, 8.0, 26, 32, 2026, 11, 03, 2026.840, 45, 7.4, 21, 23, 2026, 11, 04, 2026.842, 76, 15.3, 19, 25, 2026, 11, 05, 2026.845, 99, 6.9, 25, 36, 2026, 11, 06, 2026.848, 111, 15.4, 22, 29, 2026, 11, 07, 2026.851, 92, 14.2, 13, 19, 2026, 11, 08, 2026.853, 74, 6.4, 22, 27, 2026, 11, 09, 2026.856, 92, 7.6, 22, 29, 2026, 11, 10, 2026.859, 105, 14.6, 20, 25, 2026, 11, 11, 2026.862, 122, 9.4, 13, 20, 2026, 11, 12, 2026.864, 110, 13.1, 24, 29, 2026, 11, 13, 2026.867, 138, 10.4, 30, 40, 2026, 11, 14, 2026.870, 120, 11.2, 30, 35, 2026, 11, 15,"
       },
       {
         "source_id": "silso",
@@ -1715,7 +1718,7 @@
         "name": "Daily total sunspot number since 1818",
         "url": "https://www.sidc.be/SILSO/DATA/SN_d_tot_V2.0.csv",
         "status": 200,
-        "elapsed_ms": 2123,
+        "elapsed_ms": 1822,
         "bytes": 2898450,
         "content_type": "text/csv",
         "verdict": "pass",
@@ -1734,7 +1737,7 @@
         "name": "Flare events from the HEK query interface",
         "url": "https://www.lmsal.com/hek/her?cosec=2&cmd=search&type=column&event_type=fl&event_starttime=2024-05-08T00%3A00%3A00&event_endtime=2024-05-12T00%3A00%3A00&event_coordsys=helioprojective&x1=-1200&x2=1200&y1=-1200&y2=1200&result_limit=10&return=event_starttime%2Cevent_peaktime%2Cfl_goescls%2Car_noaanum%2Cfrm_name",
         "status": 200,
-        "elapsed_ms": 957,
+        "elapsed_ms": 899,
         "bytes": 1626,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1754,8 +1757,8 @@
         "name": "Data-source freshness",
         "url": "https://api.helioviewer.org/v2/getStatus/",
         "status": 200,
-        "elapsed_ms": 468,
-        "bytes": 1794,
+        "elapsed_ms": 480,
+        "bytes": 1791,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1773,7 +1776,7 @@
         "name": "Closest LASCO C3 image to a time",
         "url": "https://api.helioviewer.org/v2/getClosestImage/?date=2024-05-10T12%3A00%3A00Z&sourceId=5",
         "status": 200,
-        "elapsed_ms": 604,
+        "elapsed_ms": 715,
         "bytes": 282,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1794,8 +1797,8 @@
         "name": "Dataset catalog",
         "url": "https://cdaweb.gsfc.nasa.gov/hapi/catalog",
         "status": 200,
-        "elapsed_ms": 537,
-        "bytes": 108721,
+        "elapsed_ms": 548,
+        "bytes": 108802,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1813,7 +1816,7 @@
         "name": "OMNI 1-hour solar wind sample",
         "url": "https://cdaweb.gsfc.nasa.gov/hapi/data?id=OMNI2_H0_MRG1HR&parameters=DST1800&time.min=2024-05-09T00%3A00%3A00Z&time.max=2024-05-12T00%3A00%3A00Z&format=csv",
         "status": 200,
-        "elapsed_ms": 716,
+        "elapsed_ms": 676,
         "bytes": 2143,
         "content_type": "text/csv",
         "verdict": "pass",
@@ -1832,8 +1835,8 @@
         "name": "Penticton F10.7 solar radio flux",
         "url": "https://lasp.colorado.edu/lisird/latis/dap/penticton_radio_flux.json?time>=2024-05-01",
         "status": 200,
-        "elapsed_ms": 3025,
-        "bytes": 198838,
+        "elapsed_ms": 2485,
+        "bytes": 200293,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -1853,17 +1856,18 @@
         "name": "GP elements for objects launched in the last 30 days",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=last-30-days&FORMAT=json",
         "status": 200,
-        "elapsed_ms": 1866,
-        "bytes": 72881,
+        "elapsed_ms": 139,
+        "bytes": 75784,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=1 (got 172)"
+          "items>=1 (got 179)"
         ],
         "checks_failed": [],
-        "sample": "list[172], first keys: ['ARG_OF_PERICENTER', 'BSTAR', 'CLASSIFICATION_TYPE', 'ECCENTRICITY', 'ELEMENT_SET_NO', 'EPHEMERIS_TYPE', 'EPOCH', 'INCLINATION']"
+        "sample": "list[179], first keys: ['ARG_OF_PERICENTER', 'BSTAR', 'CLASSIFICATION_TYPE', 'ECCENTRICITY', 'ELEMENT_SET_NO', 'EPHEMERIS_TYPE', 'EPOCH', 'INCLINATION']",
+        "decode": "gzip"
       },
       {
         "source_id": "celestrak",
@@ -1871,17 +1875,18 @@
         "name": "Satellite catalogue (payloads, rocket bodies, debris)",
         "url": "https://celestrak.org/satcat/records.php?GROUP=last-30-days&FORMAT=json",
         "status": 200,
-        "elapsed_ms": 998,
-        "bytes": 72367,
+        "elapsed_ms": 145,
+        "bytes": 74690,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
           "status==200",
           "valid JSON",
-          "items>=1 (got 218)"
+          "items>=1 (got 225)"
         ],
         "checks_failed": [],
-        "sample": "list[218], first keys: ['APOGEE', 'DATA_STATUS_CODE', 'DECAY_DATE', 'INCLINATION', 'LAUNCH_DATE', 'LAUNCH_SITE', 'NORAD_CAT_ID', 'OBJECT_ID']"
+        "sample": "list[225], first keys: ['APOGEE', 'DATA_STATUS_CODE', 'DECAY_DATE', 'INCLINATION', 'LAUNCH_DATE', 'LAUNCH_SITE', 'NORAD_CAT_ID', 'OBJECT_ID']",
+        "decode": "gzip"
       },
       {
         "source_id": "celestrak",
@@ -1889,8 +1894,8 @@
         "name": "Space-weather indices for drag modelling",
         "url": "https://celestrak.org/SpaceData/SW-Last5Years.csv",
         "status": 200,
-        "elapsed_ms": 417,
-        "bytes": 266964,
+        "elapsed_ms": 74,
+        "bytes": 267715,
         "content_type": "application/octet-stream",
         "verdict": "pass",
         "checks_passed": [
@@ -1906,7 +1911,7 @@
         "name": "SOCRATES conjunction screening",
         "url": "https://celestrak.org/SOCRATES/",
         "status": 200,
-        "elapsed_ms": 624,
+        "elapsed_ms": 45,
         "bytes": 20619,
         "content_type": "text/html",
         "verdict": "pass",
@@ -1915,7 +1920,8 @@
           "bytes>=2000"
         ],
         "checks_failed": [],
-        "sample": "text: <!DOCTYPE html> <html> <head> <title>CelesTrak: SOCRATES Plus</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"stylesheet\" href=\"/web/bootstrap4/css/bootstrap.min.css\"> <script src=\"/web/jquery/jquery-3.7.1.min.js\"></script> <script src=\"/web/popper/umd/popper.min.js\"></script> <!-- <script src=\"https://unpkg.com/@popperjs/core@2\"></script> --> <script src=\"/web/bootstrap4/js/bootstrap.min.js\"></script> <link rel=\"stylesheet\" type=\"text/css\" href=\"/new-site.css\"> </head> <body> <div class=container> <nav class=\"navbar navbar-expand-lg lightBG navbar-light"
+        "sample": "text: <!DOCTYPE html> <html> <head> <title>CelesTrak: SOCRATES Plus</title> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"stylesheet\" href=\"/web/bootstrap4/css/bootstrap.min.css\"> <script src=\"/web/jquery/jquery-3.7.1.min.js\"></script> <script src=\"/web/popper/umd/popper.min.js\"></script> <!-- <script src=\"https://unpkg.com/@popperjs/core@2\"></script> --> <script src=\"/web/bootstrap4/js/bootstrap.min.js\"></script> <link rel=\"stylesheet\" type=\"text/css\" href=\"/new-site.css\"> </head> <body> <div class=container> <nav class=\"navbar navbar-expand-lg lightBG navbar-light",
+        "decode": "gzip"
       }
     ],
     "space_track": [
@@ -1925,7 +1931,7 @@
         "name": "Service liveness (unauthenticated login endpoint)",
         "url": "https://www.space-track.org/ajaxauth/login",
         "status": 200,
-        "elapsed_ms": 373,
+        "elapsed_ms": 457,
         "bytes": 0,
         "content_type": "application/csv",
         "verdict": "pass",
@@ -1943,7 +1949,7 @@
         "name": "Objects endpoint without a token (expects rejection)",
         "url": "https://discosweb.esoc.esa.int/api/objects",
         "status": 401,
-        "elapsed_ms": 827,
+        "elapsed_ms": 849,
         "bytes": 118,
         "content_type": "application/json",
         "verdict": "pass",
@@ -1962,7 +1968,7 @@
         "name": "Reentry predictions index",
         "url": "https://aerospace.org/reentries",
         "status": 403,
-        "elapsed_ms": 97,
+        "elapsed_ms": 191,
         "bytes": 5569,
         "content_type": "text/html",
         "verdict": "fail",
@@ -1972,7 +1978,7 @@
         "checks_failed": [
           "status 403 != 200"
         ],
-        "sample": "text: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-WrY9lObMbQxNzNqTjsWEGM&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges",
+        "sample": "text: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-psGOz1wKo0Mc6FhTxwmg50&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges",
         "decode": "gzip"
       }
     ],
@@ -1983,7 +1989,7 @@
         "name": "Current in-orbit catalogue",
         "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv",
         "status": 200,
-        "elapsed_ms": 975,
+        "elapsed_ms": 897,
         "bytes": 4000000,
         "content_type": "text/tab-separated-values",
         "verdict": "pass",
@@ -1992,7 +1998,7 @@
           "bytes>=100000"
         ],
         "checks_failed": [],
-        "sample": "text: #JCAT Satcat Launch_Tag Piece Type Name PLName LDate Parent SDate Primary DDate Status Dest Owner State Manufacturer Bus Motor Mass MassFlag DryMass DryFlag TotMass TotFlag Length LFlag Diameter DFlag Span SpanFlag Shape ODate Perigee PF Apogee AF Inc IF OpOrbit OQUAL AltNames # Updated 2026 Nov 23 0026:10 S00001 00001 1957 ALP 1957 ALP 1 R2 8K71PS No. M1-10 Stage 2 8K71A M1-10 (M1-1PS) 1957 Oct 4 - 1957 Oct 4 1933 Earth 1957 Dec 1 1000? R - OKB1 SU OKB1 Blok-A - 7790 7790 7800 ? 28.0 2.6 28.0 Cyl 1957 Oct 4 214 938 65.10 LLEO/I - - S00002 00002 1957 ALP 1957 ALP 2 P 1-y ISZ PS-1 1957 Oct 4 S0",
+        "sample": "text: #JCAT Satcat Launch_Tag Piece Type Name PLName LDate Parent SDate Primary DDate Status Dest Owner State Manufacturer Bus Motor Mass MassFlag DryMass DryFlag TotMass TotFlag Length LFlag Diameter DFlag Span SpanFlag Shape ODate Perigee PF Apogee AF Inc IF OpOrbit OQUAL AltNames # Updated 2026 Nov 30 1741:36 S00001 00001 1957 ALP 1957 ALP 1 R2 8K71PS No. M1-10 Stage 2 8K71A M1-10 (M1-1PS) 1957 Oct 4 - 1957 Oct 4 1933 Earth 1957 Dec 1 1000? R - OKB1 SU OKB1 Blok-A - 7790 7790 7800 ? 28.0 2.6 28.0 Cyl 1957 Oct 4 214 938 65.10 LLEO/I - - S00002 00002 1957 ALP 1957 ALP 2 P 1-y ISZ PS-1 1957 Oct 4 S0",
         "truncated": true
       }
     ],
@@ -2003,7 +2009,7 @@
         "name": "Open API without a key (expects rejection or error payload)",
         "url": "https://www.amsmeteors.org/members/api/open_api/get_events?year=2024",
         "status": 410,
-        "elapsed_ms": 66,
+        "elapsed_ms": 85,
         "bytes": 0,
         "content_type": "",
         "verdict": "fail",
@@ -2022,7 +2028,7 @@
         "name": "Monthly trajectory summary files",
         "url": "https://globalmeteornetwork.org/data/traj_summary_data/monthly/",
         "status": 200,
-        "elapsed_ms": 425,
+        "elapsed_ms": 271,
         "bytes": 12101,
         "content_type": "text/html",
         "verdict": "pass",
@@ -2042,8 +2048,8 @@
         "name": "Circulars archive",
         "url": "https://gcn.nasa.gov/circulars",
         "status": 200,
-        "elapsed_ms": 585,
-        "bytes": 58378,
+        "elapsed_ms": 445,
+        "bytes": 58779,
         "content_type": "text/html",
         "verdict": "pass",
         "checks_passed": [
@@ -2062,7 +2068,7 @@
         "name": "TAP schema \u2014 available tables",
         "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/tables",
         "status": 200,
-        "elapsed_ms": 8590,
+        "elapsed_ms": 8596,
         "bytes": 4000000,
         "content_type": "text/xml",
         "verdict": "pass",
@@ -2082,8 +2088,8 @@
         "name": "Open events",
         "url": "https://eonet.gsfc.nasa.gov/api/v3/events?limit=10&status=open",
         "status": 200,
-        "elapsed_ms": 650,
-        "bytes": 14622,
+        "elapsed_ms": 5367,
+        "bytes": 7012,
         "content_type": "application/rss+xml",
         "verdict": "pass",
         "checks_passed": [
@@ -2103,8 +2109,8 @@
         "name": "Recent significant events",
         "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=10&minmagnitude=5&orderby=time",
         "status": 200,
-        "elapsed_ms": 99,
-        "bytes": 7569,
+        "elapsed_ms": 58,
+        "bytes": 7793,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -2126,8 +2132,8 @@
         "name": "Available observatories",
         "url": "https://sscweb.gsfc.nasa.gov/WS/sscr/2/observatories",
         "status": 200,
-        "elapsed_ms": 404,
-        "bytes": 101077,
+        "elapsed_ms": 398,
+        "bytes": 101353,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
@@ -2147,8 +2153,8 @@
         "name": "ISS position now",
         "url": "https://api.wheretheiss.at/v1/satellites/25544",
         "status": 200,
-        "elapsed_ms": 2187,
-        "bytes": 311,
+        "elapsed_ms": 3101,
+        "bytes": 313,
         "content_type": "application/json",
         "verdict": "pass",
         "checks_passed": [
